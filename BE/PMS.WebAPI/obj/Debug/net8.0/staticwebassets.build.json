@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "u2Zcao8uHFoooA9GioQGF6covdqqTNvzTJZqjC4Jy4g=",
+  "Source": "PMS.WebAPI",
+  "BasePath": "_content/PMS.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PMS.WebAPI/wwwroot",
+      "Source": "PMS.WebAPI",
+      "ContentRoot": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/",
+      "BasePath": "_content/PMS.WebAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/uploads/3139088b-1277-4c82-9aee-fc7c11edcbd7.jpg",
+      "SourceId": "PMS.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/",
+      "BasePath": "_content/PMS.WebAPI",
+      "RelativePath": "uploads/3139088b-1277-4c82-9aee-fc7c11edcbd7.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/3139088b-1277-4c82-9aee-fc7c11edcbd7.jpg"
+    },
+    {
+      "Identity": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/uploads/50a5a9b4-bb33-4061-bcf0-db3cf613cbbe.jpg",
+      "SourceId": "PMS.WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/",
+      "BasePath": "_content/PMS.WebAPI",
+      "RelativePath": "uploads/50a5a9b4-bb33-4061-bcf0-db3cf613cbbe.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/50a5a9b4-bb33-4061-bcf0-db3cf613cbbe.jpg"
+    }
+  ]
+}

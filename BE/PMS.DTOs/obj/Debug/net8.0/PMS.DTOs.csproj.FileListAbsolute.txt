@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/bin/Debug/net8.0/PMS.DTOs.deps.json
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/bin/Debug/net8.0/PMS.DTOs.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/bin/Debug/net8.0/PMS.DTOs.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.AssemblyInfo.cs
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/refint/PMS.DTOs.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/ref/PMS.DTOs.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/bin/Debug/net8.0/PMS.DomainEntities.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/bin/Debug/net8.0/PMS.DomainEntities.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.DTOs/obj/Debug/net8.0/PMS.DTOs.csproj.Up2Date

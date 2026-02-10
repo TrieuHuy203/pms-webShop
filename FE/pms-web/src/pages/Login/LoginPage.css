@@ -1,0 +1,239 @@
+/**
+ * FILE: LoginPage.css
+ * MỤC ĐÍCH: Styling cho trang Login
+ * 
+ * CẤU TRÚC CSS:
+ * 1. .login-container: Container toàn màn hình với background gradient
+ * 2. .login-card: Card trắng ở giữa màn hình
+ * 3. .form-group: Styling cho từng field (label + input)
+ * 4. .btn-submit: Button đăng nhập với hover effect
+ * 5. .error-message: Hiển thị lỗi với màu đỏ
+ * 6. .footer-link: Link chuyển sang Register
+ */
+
+/* ============================================
+   1. CONTAINER (Toàn màn hình)
+   ============================================ */
+.login-container {
+  /* Chiếm full màn hình */
+  min-height: 100vh;
+  
+  /* Flexbox: căn giữa card */
+  display: flex;
+  align-items: center;      /* Căn giữa theo chiều dọc */
+  justify-content: center;  /* Căn giữa theo chiều ngang */
+  
+  /* Background gradient đẹp (xanh tím) */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+  /* Padding để không dính sát màn hình */
+  padding: 20px;
+}
+
+/* ============================================
+   2. CARD (Khung trắng ở giữa)
+   ============================================ */
+.login-card {
+  /* Màu nền trắng */
+  background: white;
+  
+  /* Padding bên trong */
+  padding: 40px;
+  
+  /* Bo góc đẹp */
+  border-radius: 10px;
+  
+  /* Đổ bóng để nổi bật */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  
+  /* Chiều rộng responsive */
+  width: 100%;
+  max-width: 400px; /* Nhỏ hơn Register (400px vs 450px) */
+}
+
+/* ============================================
+   3. HEADER (Tiêu đề và subtitle)
+   ============================================ */
+.login-card h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* ============================================
+   4. ERROR MESSAGE (Thông báo lỗi)
+   ============================================ */
+.error-message {
+  /* Màu đỏ nhạt */
+  background-color: #f8d7da;
+  color: #721c24;
+  
+  /* Padding và border */
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #f5c6cb;
+  
+  /* Căn giữa text */
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ============================================
+   5. FORM (Toàn bộ form)
+   ============================================ */
+.login-card form {
+  /* Flexbox: xếp theo chiều dọc */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Khoảng cách giữa các field */
+}
+
+/* ============================================
+   6. FORM GROUP (Mỗi field: label + input)
+   ============================================ */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Label */
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Input */
+.form-group input {
+  /* Padding để text không dính sát viền */
+  padding: 12px 16px;
+  
+  /* Border mặc định màu xám nhạt */
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  
+  /* Font size */
+  font-size: 14px;
+  
+  /* Transition mượt khi focus */
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Input khi focus (đang nhập) */
+.form-group input:focus {
+  outline: none; /* Tắt outline mặc định */
+  border-color: #667eea; /* Border màu xanh tím */
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3); /* Hiệu ứng phát sáng */
+}
+
+/* Input khi disabled (đang loading) */
+.form-group input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Input có lỗi (validation fail) */
+.form-group input.input-error {
+  border-color: #dc3545; /* Border màu đỏ */
+}
+
+/* ============================================
+   7. FIELD ERROR (Thông báo lỗi từng field)
+   ============================================ */
+.field-error {
+  color: #dc3545;   /* Màu đỏ */
+  font-size: 13px;  /* Nhỏ hơn text bình thường */
+  margin-top: 4px;
+}
+
+/* ============================================
+   8. SUBMIT BUTTON (Nút Login)
+   ============================================ */
+.btn-submit {
+  /* Padding để button to hơn */
+  padding: 14px;
+  
+  /* Background gradient đẹp */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+  /* Màu chữ trắng */
+  color: white;
+  
+  /* Xóa border mặc định */
+  border: none;
+  border-radius: 6px;
+  
+  /* Font */
+  font-size: 16px;
+  font-weight: 600;
+  
+  /* Cursor pointer khi hover */
+  cursor: pointer;
+  
+  /* Transition cho hover effect */
+  transition: transform 0.2s, box-shadow 0.2s;
+  
+  /* Margin top */
+  margin-top: 10px;
+}
+
+/* Button hover (khi di chuột vào) */
+.btn-submit:hover:not(:disabled) {
+  /* Nâng lên 2px */
+  transform: translateY(-2px);
+  
+  /* Đổ bóng đẹp */
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Button disabled (khi đang loading) */
+.btn-submit:disabled {
+  opacity: 0.6;           /* Mờ đi */
+  cursor: not-allowed;    /* Con trỏ cấm */
+}
+
+/* ============================================
+   9. FOOTER LINK (Link sang Register)
+   ============================================ */
+.footer-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.footer-link a {
+  color: #667eea;           /* Màu xanh tím */
+  text-decoration: none;    /* Không gạch chân */
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.footer-link a:hover {
+  color: #764ba2;           /* Đổi màu khi hover */
+  text-decoration: underline; /* Gạch chân khi hover */
+}
+
+/* ============================================
+   10. RESPONSIVE (Màn hình nhỏ)
+   ============================================ */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px; /* Giảm padding trên mobile */
+  }
+  
+  .login-card h1 {
+    font-size: 24px; /* Giảm font size tiêu đề */
+  }
+}

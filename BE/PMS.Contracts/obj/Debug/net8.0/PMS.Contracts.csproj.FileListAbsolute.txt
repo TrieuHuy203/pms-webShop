@@ -1,0 +1,17 @@
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.Contracts.deps.json
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.Contracts.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.Contracts.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.AssemblyInfo.cs
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/refint/PMS.Contracts.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/ref/PMS.Contracts.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.DomainEntities.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.DTOs.dll
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.DTOs.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/bin/Debug/net8.0/PMS.DomainEntities.pdb
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Contracts.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.Contracts/obj/Debug/net8.0/PMS.Cont.4C887589.Up2Date

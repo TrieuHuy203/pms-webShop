@@ -1,0 +1,150 @@
+.edit-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f9ff 0%, #f4f6fb 100%);
+  padding: 32px;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+}
+
+.edit-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+  border: 1px solid #eef2f7;
+}
+
+.edit-header {
+  margin-bottom: 12px;
+}
+
+.edit-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.edit-subtitle {
+  margin: 4px 0 0;
+  color: #6b7280;
+}
+
+.edit-form {
+  display: grid;
+  gap: 18px;
+}
+
+.edit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.form-field label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.image-upload {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px dashed #c7d2fe;
+  background: #f8faff;
+}
+
+.image-preview {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.image-preview img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f3f4f6;
+}
+
+.form-helper {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  color: #fff;
+  box-shadow: 0 10px 18px rgba(37, 99, 235, 0.2);
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.alert.success {
+  background: #ecfdf3;
+  color: #027a48;
+}
+
+.alert.error {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+@media (max-width: 768px) {
+  .edit-page {
+    padding: 20px;
+  }
+}

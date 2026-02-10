@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/uploads/3139088b-1277-4c82-9aee-fc7c11edcbd7.jpg",
+      "PackagePath": "staticwebassets/uploads/3139088b-1277-4c82-9aee-fc7c11edcbd7.jpg"
+    },
+    {
+      "Id": "/Users/luongtrieu/Documents/MY DOCUMENT/ProductManagement/BE/PMS.WebAPI/wwwroot/uploads/50a5a9b4-bb33-4061-bcf0-db3cf613cbbe.jpg",
+      "PackagePath": "staticwebassets/uploads/50a5a9b4-bb33-4061-bcf0-db3cf613cbbe.jpg"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.PMS.WebAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.PMS.WebAPI.props",
+      "PackagePath": "build\\PMS.WebAPI.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.PMS.WebAPI.props",
+      "PackagePath": "buildMultiTargeting\\PMS.WebAPI.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.PMS.WebAPI.props",
+      "PackagePath": "buildTransitive\\PMS.WebAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
